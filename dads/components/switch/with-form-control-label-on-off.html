@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>フォームコントロールラベルと組み合わせる（On/Off）｜スイッチ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../global.css">
+<link rel="stylesheet" href="../form-control-label/form-control-label.css">
+<link rel="stylesheet" href="switch-on-off.css">
+<script type="module" src="switch-on-off.js"></script>
+</head>
+<body>
+
+<div class="dads-form-control-label" data-size="md">
+  <label class="dads-form-control-label__label" for="with-label-switch-on-off">
+    ラベル
+    <span class="dads-form-control-label__requirement" data-required="true">※必須</span>
+  </label>
+  <p id="with-label-switch-on-off-support-text" class="dads-form-control-label__support-text">サポートテキスト</p>
+  <div class="dads-form-control-label__field">
+    <dads-switch-on-off class="dads-switch-on-off">
+      <button id="with-label-switch-on-off" class="dads-switch-on-off__button" type="button" role="switch" aria-checked="false" aria-describedby="with-label-switch-on-off-support-text" data-js-toggle>
+        <svg class="dads-switch-on-off__track" viewBox="0 0 56 36" width="56" height="36" aria-hidden="true">
+          <rect class="dads-switch-on-off__rail" x="1" y="1" width="54" height="34" rx="17" stroke-width="2"/>
+          <g class="dads-switch-on-off__thumb">
+            <circle cx="18" cy="18" r="12" fill="currentcolor"/>
+            <path class="dads-switch-on-off__icon" d="M16.4 22.3l-4.1-4.1 1.2-1.3 2.9 2.9 6-6.1 1.3 1.2z"/>
+          </g>
+        </svg>
+      </button>
+    </dads-switch-on-off>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>NFS-シラバス</title>
+
+  <link rel="stylesheet" href="../dads/global.css">
+  <link rel="stylesheet" href="../dads/components/menu-list/menu-list.css">
+  <link rel="stylesheet" href="../css/app.css">
+  <link rel="stylesheet" href="../dads/components/form-control-label/form-control-label.css">
+  <link rel="stylesheet" href="../dads/components/select/select.css">
+  <link rel="stylesheet" href="../dads/components/search-box/search-box.css">
+  <link rel="stylesheet" href="../dads/components/button/button.css">
+  <link rel="stylesheet" href="../dads/components/table/table.css">
+</head>
+
+<body>
+  <div class="app-layout">
+    <div class="app-sidebar">
+      <header class="app-sidebar__header">
+        <a href="../index.html">
+          <img
+            class="logo"
+            src="../image/nfs-logo.png"
+            alt="NFS トップページ"
+            width="40"
+            height="40"
+          >
+        </a>
+      </header>
+
+      <nav class="dads-menu-list" aria-label="メインナビゲーション">
+        <ul class="dads-menu-list__list">
+          <li>
+            <a
+              class="dads-menu-list__item"
+              data-type="standard"
+              data-size="regular"
+              href="syllabus.html"
+            >
+              <span class="dads-menu-list__label">シラバス</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="dads-menu-list__item"
+              data-type="standard"
+              data-size="regular"
+              href="handbook.html"
+            >
+              <span class="dads-menu-list__label">学生便覧</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="dads-menu-list__item"
+              data-type="standard"
+              data-size="regular"
+              href="timetable.html"
+            >
+              <span class="dads-menu-list__label">時間割</span>
+            </a>
+          </li>
+          <li>
+            <a
+              class="dads-menu-list__item"
+              data-type="standard"
+              data-size="regular"
+              href="traffic.html"
+            >
+              <span class="dads-menu-list__label">運行情報</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <main class="app-container">
+      <h1>シラバス検索</h1>
+      <form id="syllabus-search-form" class="syllabus-search">
+        <ul class="syllabus-search__filters">
+          <li class="syllabus-search__filter-department">
+            <div class="dads-form-control-label" data-size="md">
+              <label class="dads-form-control-label__label" for="department-select">
+                学科
+              </label>
+              <div class="dads-form-control-label__field">
+                <span class="dads-select">
+                  <span class="dads-select__control">
+                    <select id="department-select" class="dads-select__select" data-size="md" name="department">
+                      <option value="">全学科</option>
+                      <option value="M">機械工学科</option>
+                      <option value="E">電気工学科</option>
+                      <option value="D">電子工学科</option>
+                      <option value="J">情報工学科</option>
+                      <option value="C">物質工学科</option>
+                    </select>
+                    <svg class="dads-select__chevron" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 17L3 8L4 7L12 15L20 7L21 8L12 17Z" fill="currentcolor"></path>
+                    </svg>
+                  </span>
+                </span>
+              </div>
+            </div>
+          </li>
+          <li class="syllabus-search__filter-grade">
+            <div class="dads-form-control-label" data-size="md">
+              <label class="dads-form-control-label__label" for="grade-select">
+                学年
+              </label>
+              <div class="dads-form-control-label__field">
+                <span class="dads-select">
+                  <span class="dads-select__control">
+                    <select id="grade-select" class="dads-select__select" data-size="md" name="grade">
+                      <option value="">全学年</option>
+                      <option value="01">第１学年</option>
+                      <option value="02">第２学年</option>
+                      <option value="03">第３学年</option>
+                      <option value="04">第４学年</option>
+                      <option value="05">第５学年</option>
+                    </select>
+                    <svg class="dads-select__chevron" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 17L3 8L4 7L12 15L20 7L21 8L12 17Z" fill="currentcolor"></path>
+                    </svg>
+                  </span>
+                </span>
+              </div>
+            </div>
+          </li>
+          <li class="syllabus-search__filter-keyword">
+            <div class="dads-form-control-label" data-size="md">
+              <label class="dads-form-control-label__label" id="keyword-label" for="syllabus-keyword">
+                キーワード
+              </label>
+              <div class="dads-form-control-label__field">
+                <div class="dads-search-box" data-size="md">
+                  <div class="dads-search-box__fields">
+                    <label class="dads-search-box__input">
+                      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="m21 20.5-6-6a7.4 7.4 0 0 0 1.9-5A7.4 7.4 0 0 0 9.5 2 7.5 7.5 0 1 0 14 15.5l6 6 1-1ZM3.5 9.5a6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6 6 6 0 0 1-6-6Z" fill="currentcolor"></path>
+                      </svg>
+                      <input id="syllabus-keyword" type="search" name="keyword" placeholder="キーワードを入力" aria-labelledby="keyword-label">
+                    </label>
+                  </div>
+                  <button class="dads-button" type="submit" data-type="solid-fill" data-size="md">検索</button>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </form>
+
+      <section class="syllabus-search__results" aria-labelledby="syllabus-results-heading">
+        <h2 id="syllabus-results-heading">検索結果</h2>
+        <p id="syllabus-search-status" role="status" aria-live="polite">
+          条件を選択して「検索」を押してください。
+        </p>
+        <div class="dads-table" data-size="dense">
+          <table class="dads-table__table" aria-labelledby="syllabus-results-heading" data-width="full" data-border data-cell-border="bottom" hidden>
+            <thead>
+              <tr>
+                <th scope="col">科目名</th>
+                <th scope="col">開講対象</th>
+              </tr>
+            </thead>
+            <tbody id="syllabus-search-results"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+  <script type = "module" src="../js/app.js"></script>
+  <script type="module" src="../js/syllabus-search.js"></script>
+
+</body>
+</html>

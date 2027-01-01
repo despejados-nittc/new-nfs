@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+}
+
+.app-layout {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.app-sidebar {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-sidebar .dads-menu-list {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  flex: 1;
+  border-inline-end: 1px solid var(--color-neutral-solid-gray-420);
+}
+
+.logo {
+  display: flex;
+  align-items: left;
+  justify-content: left;
+  margin-left: 16px;
+  margin-top: 16px;
+  margin-right: 16px;
+  margin-bottom: 16px;
+}
+
+.app-container {
+  padding: 16px;
+}
+
+.syllabus-search__filters {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 10px;
+  margin: -8px;
+  padding: 8px;
+  list-style: none;
+}
+
+.syllabus-search__filters .syllabus-search__filter-department,
+.syllabus-search__filters .syllabus-search__filter-grade{
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+
+.syllabus-search__filters .syllabus-search__filter-keyword {
+  flex: 4 1 0;
+  min-width: 0;
+}
+
+.syllabus-search__filters .dads-select__control,
+.syllabus-search__filters .dads-select__select {
+  width: 100%;
+}
+
+.syllabus-search__results {
+  margin-block-start: 2rem;
+}
